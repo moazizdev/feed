@@ -3,10 +3,191 @@
 		<title>اقتصاد</title>
 		<link>http://192.168.1.50:8081/api/query.php?user=admin&amp;t=4IzCA6HFSoouCSR9nVqNkV&amp;f=html</link>
 		<description>RSS feed of اقتصاد</description>
-		<pubDate>Sun, 29 Nov 2026 20:30:03 +0200</pubDate>
-		<lastBuildDate>Sun, 29 Nov 2026 18:30:03 GMT</lastBuildDate>
+		<pubDate>Sun, 29 Nov 2026 20:45:03 +0200</pubDate>
+		<lastBuildDate>Sun, 29 Nov 2026 18:45:03 GMT</lastBuildDate>
 		<atom:link href="http://192.168.1.50:8081/api/query.php?user=admin&amp;t=4IzCA6HFSoouCSR9nVqNkV&amp;f=rss" rel="self" type="application/rss+xml" />
 				<item>
+			<title>أسعار العملات في مصر</title>
+			<link>https://realegp.com/</link>
+						<description><![CDATA[<table data-sanitized-class="table currencies-table">
+              <thead>
+                <tr data-sanitized-class="thick-border">
+                  <th data-sanitized-class="text-end">العملة</th>
+                  <th>سعر البنك</th>
+                  <th>
+                    <div>سعر السوق</div>
+                    <div data-sanitized-class="range">من - إلى</div>
+                  </th>
+                </tr>
+              </thead>
+              <tbody>
+                
+                <tr>
+                  <td data-sanitized-class="text-end">
+                    <a href="https://realegp.com/usd">
+                      <div data-sanitized-class="justify-content-start">
+                        <div data-sanitized-class="flag-img">
+                          <i data-sanitized-class="fi fi-us fib"></i>
+                        </div>
+                        <div>دولار أمريكي</div>
+                      </div>
+                    </a>
+                  </td>
+                  <td>
+                    <div>
+                      <span data-sanitized-class="fixed-num">54.58</span>
+                      
+                      <i data-sanitized-class="bi bi-caret-down-fill"></i>
+                      
+                    </div>
+                  </td>
+                  <td data-sanitized-class="market-cell">
+                    <div>
+                      <span data-sanitized-class="fixed-num">56.22</span>
+                      
+                      <i data-sanitized-class="bi bi-caret-up-fill"></i>
+                      
+                    </div>
+                    <div data-sanitized-class="range">55.83 - 56.5</div>
+                  </td>
+                </tr>
+                
+                <tr>
+                  <td data-sanitized-class="text-end">
+                    <a href="https://realegp.com/eur">
+                      <div data-sanitized-class="justify-content-start">
+                        <div data-sanitized-class="flag-img">
+                          <i data-sanitized-class="fi fi-eu fib"></i>
+                        </div>
+                        <div>يورو</div>
+                      </div>
+                    </a>
+                  </td>
+                  <td>
+                    <div>
+                      <span data-sanitized-class="fixed-num">59.77</span>
+                      
+                      <i data-sanitized-class="bi bi-caret-down-fill"></i>
+                      
+                    </div>
+                  </td>
+                  <td data-sanitized-class="market-cell">
+                    <div>
+                      <span data-sanitized-class="fixed-num">61.56</span>
+                      
+                      <i data-sanitized-class="bi bi-caret-up-fill"></i>
+                      
+                    </div>
+                    <div data-sanitized-class="range">61.13 - 61.87</div>
+                  </td>
+                </tr>
+                
+                <tr>
+                  <td data-sanitized-class="text-end">
+                    <a href="https://realegp.com/sar">
+                      <div data-sanitized-class="justify-content-start">
+                        <div data-sanitized-class="flag-img">
+                          <i data-sanitized-class="fi fi-sa fib"></i>
+                        </div>
+                        <div>ريال سعودي</div>
+                      </div>
+                    </a>
+                  </td>
+                  <td>
+                    <div>
+                      <span data-sanitized-class="fixed-num">14.44</span>
+                      
+                      <i data-sanitized-class="bi bi-caret-down-fill"></i>
+                      
+                    </div>
+                  </td>
+                  <td data-sanitized-class="market-cell">
+                    <div>
+                      <span data-sanitized-class="fixed-num">14.87</span>
+                      
+                      <i data-sanitized-class="bi bi-caret-up-fill"></i>
+                      
+                    </div>
+                    <div data-sanitized-class="range">14.77 - 14.94</div>
+                  </td>
+                </tr>
+                
+                <tr>
+                  <td data-sanitized-class="text-end">
+                    <a href="https://realegp.com/kwd">
+                      <div data-sanitized-class="justify-content-start">
+                        <div data-sanitized-class="flag-img">
+                          <i data-sanitized-class="fi fi-kw fib"></i>
+                        </div>
+                        <div>دينار كويتي</div>
+                      </div>
+                    </a>
+                  </td>
+                  <td>
+                    <div>
+                      <span data-sanitized-class="fixed-num">177.2</span>
+                      
+                      <i data-sanitized-class="bi bi-caret-down-fill"></i>
+                      
+                    </div>
+                  </td>
+                  <td data-sanitized-class="market-cell">
+                    <div>
+                      <span data-sanitized-class="fixed-num">182.53</span>
+                      
+                      <i data-sanitized-class="bi bi-caret-up-fill"></i>
+                      
+                    </div>
+                    <div data-sanitized-class="range">181.2 - 183.4</div>
+                  </td>
+                </tr>
+                
+                <tr>
+                  <td data-sanitized-class="text-end">
+                    <a href="https://realegp.com/aed">
+                      <div data-sanitized-class="justify-content-start">
+                        <div data-sanitized-class="flag-img">
+                          <i data-sanitized-class="fi fi-ae fib"></i>
+                        </div>
+                        <div>درهم اماراتي</div>
+                      </div>
+                    </a>
+                  </td>
+                  <td>
+                    <div>
+                      <span data-sanitized-class="fixed-num">14.75</span>
+                      
+                      <i data-sanitized-class="bi bi-caret-down-fill"></i>
+                      
+                    </div>
+                  </td>
+                  <td data-sanitized-class="market-cell">
+                    <div>
+                      <span data-sanitized-class="fixed-num">15.19</span>
+                      
+                      <i data-sanitized-class="bi bi-caret-up-fill"></i>
+                      
+                    </div>
+                    <div data-sanitized-class="range">15.08 - 15.27</div>
+                  </td>
+                </tr>
+                
+  
+              </tbody>
+            </table>]]></description>
+			<pubDate>Sun, 29 Nov 2026 20:32:15 +0200</pubDate>
+			<guid isPermaLink="false">1795977143803584</guid>
+		</item>
+		<item>
+			<title>تسارع التضخم الأمريكي يحسم رفع الفائدة في ديسمبر</title>
+			<link>https://newsletter.amwal.ai/p/574</link>
+						<dc:creator>Amwal AI - أموال إيه آي</dc:creator>
+			<media:content url="https://substackcdn.com/image/fetch/$s_!S9w4!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa60ebb61-bc2c-4664-be8c-e0790f5fdcde_1920x1079.jpeg" type="image/jpeg"></media:content>
+			<description><![CDATA[<div data-attrs='{"url":"https://newsletter.amwal.ai/subscribe?","text":"Subscribe","language":"en"}' data-component-name="SubscribeWidgetToDOM" data-sanitized-class="subscription-widget-wrap-editor"><div data-sanitized-class="subscription-widget show-subscribe"><div data-sanitized-class="preamble"><p data-sanitized-class="cta-caption">فاتتك الأخبار؟ اشترك لتصلك نشرتنا على بريدك الإلكتروني</p></div><div data-sanitized-class="fake-input-wrapper"><div data-sanitized-class="fake-input"></div><div data-sanitized-class="fake-button"></div></div></div></div><div data-sanitized-class="captioned-image-container"><figure><a href="https://substackcdn.com/image/fetch/%24s_!S9w4!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa60ebb61-bc2c-4664-be8c-e0790f5fdcde_1920x1079.jpeg" data-component-name="Image2ToDOM" data-sanitized-class="image-link image2 is-viewable-img"><div data-sanitized-class="image2-inset"><picture><source type="image/webp"><img src="https://substackcdn.com/image/fetch/%24s_!S9w4!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa60ebb61-bc2c-4664-be8c-e0790f5fdcde_1920x1079.jpeg" width="1456" height="818" data-attrs='{"src":"https://substack-post-media.s3.amazonaws.com/public/images/a60ebb61-bc2c-4664-be8c-e0790f5fdcde_1920x1079.jpeg","srcNoWatermark":null,"fullscreen":null,"imageSize":null,"height":818,"width":1456,"resizeWidth":null,"bytes":null,"alt":null,"title":null,"type":null,"href":null,"belowTheFold":false,"topImage":true,"internalRedirect":null,"isProcessing":false,"align":null,"offset":false}' alt="" data-sanitized-class="sizing-normal"></picture><div data-sanitized-class="image-link-expand"><div data-sanitized-class="pencraft pc-display-flex pc-gap-8 pc-reset"><button data-sanitized-class="pencraft pc-reset pencraft icon-container restack-image buttonBase-tqxFUX"></button><button data-sanitized-class="pencraft pc-reset pencraft icon-container view-image buttonBase-tqxFUX"></button></div></div></div></a></figure></div><p>أهلًا بكم في نشرة أموال الأسبوعية!</p><p>توقفنا في عددنا السابق عند هبوط الأسهم والذهب وبتكوين معًا، ونناقش هذا الأسبوع بيانات التضخم والنمو الأمريكية وتوقعات رفع الفائدة في ديسمبر. ثم نناقش صعود الأسهم بعد عودة مؤسس Nvidia إلى رئاستها التنفيذية، ونعرض تقديراتنا لأسعار أسهم أبرز الشركات، ونختم بقراءتنا المعتادة للذهب وبتكوين.</p><p data-attrs='{"url":"https://www.amwal.ai/#portfolios","text":"للاشتراك في محافظ أموال","action":null,"class":null}' data-component-name="ButtonCreateButton" data-sanitized-class="button-wrapper"><a href="https://www.amwal.ai/#portfolios" data-sanitized-class="button primary"><span>للاشتراك في محافظ أموال</span></a></p><h2>التضخم الأساسي الأمريكي يرتفع إلى ٣٫٣٪ والأسواق تُسعِّر رفع الفائدة في ديسمبر</h2><p>صدر يوم الأربعاء ٢٥ نوڤمبر مؤشر أسعار نفقات الاستهلاك الشخصي الأمريكي (PCE) لشهر أكتوبر، وارتفع المؤشر الأساسي ٠٫٣٪ على أساس شهري، كما كان متوقعًا، و٣٫٣٪ على أساس سنوي مقابل توقعات عند ٣٫٢٪ فقط، بينما ارتفع المؤشر العام ٣٫٨٪ على أساس سنوي، من ٣٫٧٪ في سبتمبر. وفي اليوم نفسه، أظهر تقرير الاحتياطي الفيدرالي عن أوضاع الاقتصاد الأمريكي أن الأسعار والأجور ارتفعت بوتيرة معتدلة، ورفع تقدير نمو الاقتصاد الأمريكي في الربع الثالث إلى ٤٫٣٪ بمعدل سنوي، من ٣٫٤٪ في التقدير الأول. وتُسعِّر الأسواق حاليًا احتمالًا بنحو ٩٨٪ لرفع الفيدرالي الفائدة ٢٥ نقطة أساس في اجتماعه يوم الأربعاء ٩ ديسمبر، مقارنة بنحو ٨٩٪ في بداية الأسبوع.</p><p>وفي أسواق السندات، أغلق عائد سندات العشر سنوات جلسات هذا الأسبوع مرتفعًا نقطتي أساس إلى ٤٫٩٤٪، بعد أن تراجع يوم الأربعاء إلى ٤٫٨٥٪، في أدنى إغلاق له منذ ٥ نوڤمبر، ثم ارتفع ٩ نقاط أساس يوم الجمعة مع صعود الأسهم. وارتفع عائد السندات لأجل عامين ٦ نقاط أساس إلى ٤٫٦٩٪.</p><div data-sanitized-class="captioned-image-container"><figure><a href="https://substackcdn.com/image/fetch/%24s_!JkBB!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F426cf37f-d3e1-49fe-b7bb-7cddc28d24cf_2048x1148.png" data-component-name="Image2ToDOM" data-sanitized-class="image-link image2 is-viewable-img"><div data-sanitized-class="image2-inset"><picture><source type="image/webp"><img src="https://substackcdn.com/image/fetch/%24s_!JkBB!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F426cf37f-d3e1-49fe-b7bb-7cddc28d24cf_2048x1148.png" width="1456" height="816" data-attrs='{"src":"https://substack-post-media.s3.amazonaws.com/public/images/426cf37f-d3e1-49fe-b7bb-7cddc28d24cf_2048x1148.png","srcNoWatermark":null,"fullscreen":null,"imageSize":null,"height":816,"width":1456,"resizeWidth":null,"bytes":null,"alt":null,"title":null,"type":null,"href":null,"belowTheFold":false,"topImage":false,"internalRedirect":null,"isProcessing":false,"align":null,"offset":false}' alt="" data-sanitized-class="sizing-normal"></picture><div data-sanitized-class="image-link-expand"><div data-sanitized-class="pencraft pc-display-flex pc-gap-8 pc-reset"><button data-sanitized-class="pencraft pc-reset pencraft icon-container restack-image buttonBase-tqxFUX"></button><button data-sanitized-class="pencraft pc-reset pencraft icon-container view-image buttonBase-tqxFUX"></button></div></div></div></a></figure></div><p><strong>💡 توقعات خبراء أموال: ما زلنا نتوقع في أموال أن يرفع الفيدرالي الفائدة ٢٥ نقطة أساس في اجتماعه يوم ٩ ديسمبر، ثم يواصل رفعها في الأشهر الأولى من ٢٠٢٧ للسيطرة على التضخم الناتج عن أزمة الطاقة، ونستبعد خفضها لتخفيف الضغط على الأسهم. ونرى أن الخطر الأكبر في ٢٠٢٧ هو تصاعد الحرب بين الولايات المتحدة وإيران مع استمرار أزمة الطاقة أو تفاقمها.</strong></p><div data-attrs='{"url":"https://newsletter.amwal.ai/p/574?utm_source=substack&amp;utm_medium=email&amp;utm_content=share&amp;action=share","text":"Share"}' data-component-name="CaptionedButtonToDOM" data-sanitized-class="captioned-button-wrap"><div data-sanitized-class="preamble"><p data-sanitized-class="cta-caption">لديك صديق مهتم بالاستثمار؟ شارك نشرتنا معه</p></div><p data-attrs='{"url":"https://newsletter.amwal.ai/p/574?utm_source=substack&amp;utm_medium=email&amp;utm_content=share&amp;action=share","text":"Share"}' data-component-name="ButtonCreateButton" data-sanitized-class="button-wrapper"><a href="https://newsletter.amwal.ai/p/574?utm_source=substack&amp;utm_medium=email&amp;utm_content=share&amp;action=share" data-sanitized-class="button primary"><span>Share</span></a></p></div><h2>مؤشر S&amp;P 500 يرتفع ٥٫٦٪ بعد عودة مؤسس Nvidia إلى رئاستها التنفيذية</h2><p>ارتفع مؤشر S&amp;P 500 خلال الأسبوع بنسبة ٥٫٦٪، في أفضل أسبوع له منذ أبريل ٢٠٢٥، ومؤشر Nasdaq 100 بنسبة ٦٫٨٪، رغم أن الأسبوع اقتصر على أربع جلسات فقط بسبب عطلة عيد الشكر. وجاء ذلك بعد أن صوَّت مجلس إدارة Nvidia بالإجماع يوم الأحد ٢٢ نوڤمبر على إعادة جنسن هوانج، مؤسس الشركة، إلى رئاستها التنفيذية وعضوية مجلس إدارتها، وأُعلن القرار صباح الاثنين قبل افتتاح السوق، بعد ١١ يومًا من استقالته. وقال المجلس أنه تلقى آراء من مستويات عليا في الحكومة الأمريكية، وخلص إلى أن عودته لا تمثل خطرًا على الأمن القومي، وأشار إلى أنه شكَّل مؤخرًا لجنة من أعضائه المستقلين للأمن القومي والرقابة على الصادرات. تُرجِّح المصادر أن ضغطًا سياسيًا من الإدارة الأمريكية، ممثلةً في الرئيس ترامب ووزير التجارة هوارد لوتنيك، قد دفع مجلس إدارة Nvidia للتراجع عن قراره. وقفز سهم Nvidia يوم الاثنين ٣١٫٥٪، في أكبر ارتفاع يومي له منذ مايو ٢٠٠٣، لكنه أغلق يوم الجمعة أقل ٨٫٨٪ من إغلاق الاثنين، لينهي الأسبوع مرتفعًا ١٩٫٩٪. بينما وضعت وكالة S&amp;P Global Ratings يوم الأربعاء تصنيف Nvidia الائتماني (AA) قيد المراقبة مع احتمال خفضه درجة واحدة خلال نحو ٩٠ يومًا، بسبب مخاطر تتعلق بالحوكمة والإدارة التنفيذية.</p><p>وبعد جلسة الإثنين، تخارجت رؤوس الأموال من أسهم الرقائق بعد صعودها الحاد، فهبط مؤشر أشباه الموصلات ٧٫٩٪ يوم الثلاثاء وسهم Micron ١١٪، بينما تراجع مؤشر S&amp;P 500 بنسبة ٠٫٥٪. وفي جلسة الجمعة القصيرة، ارتفع سهم Nvidia ٠٫٨٪ بينما صعد مؤشر أشباه الموصلات ٤٫٧٪، في يوم ذكرت فيه تقارير صحفية أن معدات حوسبة سحابية من صنع Nvidia يُمنع تصديرها إلى الصين دون ترخيص قد ظهرت في مشروع مركز بيانات في شنغهاي، ولم تعلِّق الشركة على ذلك.</p><p>ونرى في أموال أن هذا الصعود لن يستمر، ولن يُنهي حلقة الانهيار المُفرغة التي تناولناها في عددنا السابق، لأن الدعم الذي يوقف هذه الحلقة عادة يأتي من البنك المركزي، والفيدرالي يتجه حاليًا إلى رفع الفائدة لا خفضها.</p><div><hr></div><h2>تقدير أسعار أسهم أبرز الشركات</h2><p>ارتفع سهم Microsoft ١٫٧٪ فقط خلال الأسبوع، في أضعف أداء بين الأسهم الستة التي نقدِّر أسعارها. وقد خفَّضنا تقديرنا لسعره على المدى الطويل بسبب اعتماد الشركة الكبير على عميلها الرئيسي في مجال الذكاء الاصطناعي، OpenAI، الذي قد يطرح أسهمه في البورصة قريبًا. وعلى هذا الأساس، خفَّضنا تقديرنا لسعر سهم Microsoft على المدى الطويل من ٤٨٩ إلى ٤٢٢ دولارًا، بعد خفض تقديرنا لربحية السهم في ٢٠٢٧ من ١٩٫٥٥ إلى ١٩٫٢٠ دولار، وخفض تقييم السهم من ٢٥ إلى ٢٢ ضعفًا لهذه الربحية.</p><p>ورفعنا تقديرنا لسعر سهم Meta من ٥٢٢ إلى ٥٤٨ دولارًا، مع رفع تقييم السهم من ١٨ إلى ٢٠ ضعفًا لربحيته، رغم خفض تقديرنا لهذه الربحية في ٢٠٢٧ من ٢٩ إلى ٢٧٫٣٩ دولار بسبب إنفاق الشركة الكبير. كما رفعنا تقديرنا لسعر سهم Nvidia من ٢٤٨ إلى ٣١٠ دولار بعد رفع تقييم السهم من ٢٠ إلى ٢٥ ضعفًا لربحيته المتوقعة في ٢٠٢٧، دون تغيير في تقديرنا لهذه الربحية.</p><p><strong>وما زالت محافظ أموال خارج سوق الأسهم بعد تحولها إلى السيولة النقدية في ٦ أكتوبر، ولن تعود إلى الشراء قبل أن تتضح الصورة، لأن دعم البنك المركزي، الذي يوقف حلقة الانهيار المُفرغة عادة، غير متوقع في الوقت الراهن، وقد انخفض مؤشر Nasdaq 100 بنحو ١٤٫٤٪ منذ قرارنا بالتخارج من الأسواق.</strong></p><p><strong>تقديرات أموال لأسعار الأسهم الرئيسية:</strong></p><div data-sanitized-class="captioned-image-container"><figure><a href="https://substackcdn.com/image/fetch/%24s_!U3qK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9ee68bfd-72be-4c28-9efe-0da713adf0d1_1456x816.png" data-component-name="Image2ToDOM" data-sanitized-class="image-link image2 is-viewable-img"><div data-sanitized-class="image2-inset"><picture><source type="image/webp"><img src="https://substackcdn.com/image/fetch/%24s_!U3qK!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9ee68bfd-72be-4c28-9efe-0da713adf0d1_1456x816.png" width="1456" height="816" data-attrs='{"src":"https://substack-post-media.s3.amazonaws.com/public/images/9ee68bfd-72be-4c28-9efe-0da713adf0d1_1456x816.png","srcNoWatermark":null,"fullscreen":null,"imageSize":null,"height":816,"width":1456,"resizeWidth":null,"bytes":null,"alt":null,"title":null,"type":null,"href":null,"belowTheFold":true,"topImage":false,"internalRedirect":null,"isProcessing":false,"align":null,"offset":false}' alt="" data-sanitized-class="sizing-normal"></picture><div data-sanitized-class="image-link-expand"><div data-sanitized-class="pencraft pc-display-flex pc-gap-8 pc-reset"><button data-sanitized-class="pencraft pc-reset pencraft icon-container restack-image buttonBase-tqxFUX"></button><button data-sanitized-class="pencraft pc-reset pencraft icon-container view-image buttonBase-tqxFUX"></button></div></div></div></a></figure></div><h2>الذهب يرتفع ٣٫٤٪ بعد تعافيه من هبوط يوم الأربعاء</h2><p>ارتفع الذهب في السوق الفورية ٣٫٤٪ خلال الأسبوع إلى نحو ٣,٦٥١ دولارًا للأونصة. وصعد يوم الاثنين ٢٫٩٪، ثم تراجع ٢٫٢٪ يوم الثلاثاء، يوم انتهاء صلاحية عقود الخيارات الذي توقعنا في عددنا السابق أن يكون دافعًا لصعود مؤقت في جلسة الاثنين. وهبط يوم الأربعاء دون ٣,٥٠٠ دولار خلال التداول بعد صدور بيانات التضخم والنمو الأمريكية، ثم عاد إلى الارتفاع مع تعافي الأسهم.</p><p>ويُظهر الرسم البياني التالي لأسعار العقود الآجلة للذهب أن السعر عاد يوم الجمعة إلى منطقة الدعم الحالية عند ٣,٦١٠-٣,٧٨٠ دولارًا للأونصة، بعد أن أغلق دونها يومي الثلاثاء والأربعاء.</p><p><strong>ملحوظة:</strong> يتم احتساب مناطق الدعم والمقاومة بناءً على متابعتنا الدقيقة لحركة رؤوس الأموال في أسواق العقود الآجلة وعقود الخيارات.</p><div data-sanitized-class="captioned-image-container"><figure><a href="https://substackcdn.com/image/fetch/%24s_!alPs!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe0df4dc2-ab77-42cb-83ff-ebce66f68e20_2048x1148.png" data-component-name="Image2ToDOM" data-sanitized-class="image-link image2 is-viewable-img"><div data-sanitized-class="image2-inset"><picture><source type="image/webp"><img src="https://substackcdn.com/image/fetch/%24s_!alPs!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe0df4dc2-ab77-42cb-83ff-ebce66f68e20_2048x1148.png" width="1456" height="816" data-attrs='{"src":"https://substack-post-media.s3.amazonaws.com/public/images/e0df4dc2-ab77-42cb-83ff-ebce66f68e20_2048x1148.png","srcNoWatermark":null,"fullscreen":null,"imageSize":null,"height":816,"width":1456,"resizeWidth":null,"bytes":null,"alt":null,"title":null,"type":null,"href":null,"belowTheFold":true,"topImage":false,"internalRedirect":null,"isProcessing":false,"align":null,"offset":false}' alt="" data-sanitized-class="sizing-normal"></picture><div data-sanitized-class="image-link-expand"><div data-sanitized-class="pencraft pc-display-flex pc-gap-8 pc-reset"><button data-sanitized-class="pencraft pc-reset pencraft icon-container restack-image buttonBase-tqxFUX"></button><button data-sanitized-class="pencraft pc-reset pencraft icon-container view-image buttonBase-tqxFUX"></button></div></div></div></a></figure></div><p><strong>💡 توقعات خبراء أموال: تبقى نظرتنا إلى الذهب على المدى الطويل إيجابية. وإذا تواصل التعافي الذي بدأ يوم الأربعاء خلال الأسبوع أو الأسبوعين المقبلين، فنتوقع أن يرتفع السعر نحو ٤,١٠٠ دولار، وأن يصعد بقوة أكبر بعد توقف الفيدرالي عن رفع الفائدة، أي بعد الربع الأول من ٢٠٢٧.</strong></p><div data-sanitized-class="captioned-image-container"><figure><a href="https://www.amwal.ai/" data-component-name="Image2ToDOM" data-sanitized-class="image-link image2"><div data-sanitized-class="image2-inset"><picture><source type="image/webp"><img src="https://substackcdn.com/image/fetch/%24s_!rZ8Y!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb59c7805-96f5-4e5d-85fb-9f0c5140983d_1100x220.jpeg" width="1100" height="220" data-attrs='{"src":"https://substack-post-media.s3.amazonaws.com/public/images/b59c7805-96f5-4e5d-85fb-9f0c5140983d_1100x220.jpeg","srcNoWatermark":null,"fullscreen":null,"imageSize":null,"height":220,"width":1100,"resizeWidth":null,"bytes":null,"alt":"","title":null,"type":null,"href":"https://www.amwal.ai/","belowTheFold":true,"topImage":false,"internalRedirect":null,"isProcessing":false,"align":null,"offset":false}' alt="" title="" data-sanitized-class="sizing-normal"></picture><div></div></div></a></figure></div><h2>بتكوين يتراجع ٢٫٧٪ مع استمرار خروج رؤوس الأموال من صناديق ETF</h2><p>ارتفع بتكوين صباح الاثنين، قبل افتتاح السوق الأمريكية، إلى نحو ٦٤,٥٠٠ دولار، أعلى مستوياته خلال الأسبوع، ثم هبط يوم الأربعاء إلى نحو ٥٧,٢٠٠ دولار. ويتداول حاليًا عند حوالي ٥٩,٢٠٠ دولار، بتراجع ٢٫٧٪ عن مستواه قبل أسبوع. ويبلغ المتوسط الحقيقي للسوق (True Market Mean)، أي متوسط تكلفة المستثمرين النشطين، نحو ٧٥,٩٠٠ دولار، وهو المستوى الذي يفصل بين موجات الصعود والهبوط.</p><p>وبلغ صافي رؤوس الأموال المتدفقة خارج صناديق بتكوين المتداولة في البورصات الأمريكية (ETFs) نحو ١٫٦٥ مليار دولار خلال الأسبوع، ويقل السعر حاليًا بنحو ٣٢٪ عن متوسط تكلفة مستثمري هذه الصناديق البالغ نحو ٨٧,٣٠٠ دولار، كما يقل السعر عن متوسط تكلفة حاملي المدى القصير (STH Cost Basis)، أي من اشتروا في الأشهر الأخيرة، والذي يبلغ حاليًا نحو ٧٢,٠٠٠ دولار.</p><p><strong>💡 توقعات خبراء أموال: نرى أن هبوط بتكوين سيستمر طالما استمرت أزمة السيولة، ونعدُّ أي تراجع إلى مستويات ٥٠,٠٠٠-٥٥,٠٠٠ دولار فرصة مناسبة للشراء، ونتوقع أن يتشكل قاع الدورة الحالية بين ٣٥,٠٠٠ و٤٠,٠٠٠ دولار. وسيكون أي إغلاق أسبوعي فوق المتوسط الحقيقي للسوق، عند نحو ٧٥,٩٠٠ دولار، إشارة إلى تحول إيجابي.</strong></p><div><hr></div><h2>ما يجب مراقبته خلال الأسبوع المقبل</h2><ul><li><p>الثلاثاء ١ ديسمبر: مؤشر مديري المشتريات لقطاع الصناعة الأمريكي (ISM) لشهر نوڤمبر، وبيانات الوظائف الشاغرة في الولايات المتحدة (JOLTS) لشهر أكتوبر.</p></li><li><p>الخميس ٣ ديسمبر: مؤشر مديري المشتريات لقطاع الخدمات الأمريكي (ISM) لشهر نوڤمبر.</p></li><li><p>الجمعة ٤ ديسمبر: تقرير الوظائف الأمريكي لشهر نوڤمبر (إضافة متوقعة لنحو ٩٠,٠٠٠ وظيفة بعد ١٦٥,٠٠٠ وظيفة في أكتوبر، واستقرار معدل البطالة عند ٤٫١٪).</p></li></ul><p><strong>ترقَّبوا عددنا القادم لمواكبة أبرز المستجدات وتحليل انعكاساتها على مختلف الأصول الاستثمارية.</strong></p><p data-attrs='{"url":"https://www.amwal.ai/","text":"للمزيد من المعلومات عن أموال، زُر موقعنا","action":null,"class":null}' data-component-name="ButtonCreateButton" data-sanitized-class="button-wrapper"><a href="https://www.amwal.ai/" data-sanitized-class="button primary"><span>للمزيد من المعلومات عن أموال، زُر موقعنا</span></a></p>]]></description>
+			<pubDate>Sun, 29 Nov 2026 20:02:24 +0200</pubDate>
+			<guid isPermaLink="false">1795977143803583</guid>
+		</item>
+		<item>
 			<title>أسعار العملات في مصر</title>
 			<link>https://realegp.com/</link>
 						<description><![CDATA[<table data-sanitized-class="table currencies-table">
@@ -2530,350 +2711,6 @@
             </table>]]></description>
 			<pubDate>Sat, 28 Nov 2026 23:32:15 +0200</pubDate>
 			<guid isPermaLink="false">1795901540737083</guid>
-		</item>
-		<item>
-			<title>أسعار العملات في مصر</title>
-			<link>https://realegp.com/</link>
-						<description><![CDATA[<table data-sanitized-class="table currencies-table">
-              <thead>
-                <tr data-sanitized-class="thick-border">
-                  <th data-sanitized-class="text-end">العملة</th>
-                  <th>سعر البنك</th>
-                  <th>
-                    <div>سعر السوق</div>
-                    <div data-sanitized-class="range">من - إلى</div>
-                  </th>
-                </tr>
-              </thead>
-              <tbody>
-                
-                <tr>
-                  <td data-sanitized-class="text-end">
-                    <a href="https://realegp.com/usd">
-                      <div data-sanitized-class="justify-content-start">
-                        <div data-sanitized-class="flag-img">
-                          <i data-sanitized-class="fi fi-us fib"></i>
-                        </div>
-                        <div>دولار أمريكي</div>
-                      </div>
-                    </a>
-                  </td>
-                  <td>
-                    <div>
-                      <span data-sanitized-class="fixed-num">54.77</span>
-                      
-                      <i data-sanitized-class="bi bi-caret-up-fill"></i>
-                      
-                    </div>
-                  </td>
-                  <td data-sanitized-class="market-cell">
-                    <div>
-                      <span data-sanitized-class="fixed-num">56.21</span>
-                      
-                      <i data-sanitized-class="bi bi-caret-up-fill"></i>
-                      
-                    </div>
-                    <div data-sanitized-class="range">55.82 - 56.49</div>
-                  </td>
-                </tr>
-                
-                <tr>
-                  <td data-sanitized-class="text-end">
-                    <a href="https://realegp.com/eur">
-                      <div data-sanitized-class="justify-content-start">
-                        <div data-sanitized-class="flag-img">
-                          <i data-sanitized-class="fi fi-eu fib"></i>
-                        </div>
-                        <div>يورو</div>
-                      </div>
-                    </a>
-                  </td>
-                  <td>
-                    <div>
-                      <span data-sanitized-class="fixed-num">59.98</span>
-                      
-                      <i data-sanitized-class="bi bi-caret-up-fill"></i>
-                      
-                    </div>
-                  </td>
-                  <td data-sanitized-class="market-cell">
-                    <div>
-                      <span data-sanitized-class="fixed-num">61.55</span>
-                      
-                      <i data-sanitized-class="bi bi-caret-up-fill"></i>
-                      
-                    </div>
-                    <div data-sanitized-class="range">61.12 - 61.86</div>
-                  </td>
-                </tr>
-                
-                <tr>
-                  <td data-sanitized-class="text-end">
-                    <a href="https://realegp.com/sar">
-                      <div data-sanitized-class="justify-content-start">
-                        <div data-sanitized-class="flag-img">
-                          <i data-sanitized-class="fi fi-sa fib"></i>
-                        </div>
-                        <div>ريال سعودي</div>
-                      </div>
-                    </a>
-                  </td>
-                  <td>
-                    <div>
-                      <span data-sanitized-class="fixed-num">14.49</span>
-                      
-                      <i data-sanitized-class="bi bi-caret-up-fill"></i>
-                      
-                    </div>
-                  </td>
-                  <td data-sanitized-class="market-cell">
-                    <div>
-                      <span data-sanitized-class="fixed-num">14.87</span>
-                      
-                      <i data-sanitized-class="bi bi-caret-up-fill"></i>
-                      
-                    </div>
-                    <div data-sanitized-class="range">14.77 - 14.94</div>
-                  </td>
-                </tr>
-                
-                <tr>
-                  <td data-sanitized-class="text-end">
-                    <a href="https://realegp.com/kwd">
-                      <div data-sanitized-class="justify-content-start">
-                        <div data-sanitized-class="flag-img">
-                          <i data-sanitized-class="fi fi-kw fib"></i>
-                        </div>
-                        <div>دينار كويتي</div>
-                      </div>
-                    </a>
-                  </td>
-                  <td>
-                    <div>
-                      <span data-sanitized-class="fixed-num">177.8</span>
-                      
-                      <i data-sanitized-class="bi bi-caret-up-fill"></i>
-                      
-                    </div>
-                  </td>
-                  <td data-sanitized-class="market-cell">
-                    <div>
-                      <span data-sanitized-class="fixed-num">182.5</span>
-                      
-                      <i data-sanitized-class="bi bi-caret-up-fill"></i>
-                      
-                    </div>
-                    <div data-sanitized-class="range">181.2 - 183.4</div>
-                  </td>
-                </tr>
-                
-                <tr>
-                  <td data-sanitized-class="text-end">
-                    <a href="https://realegp.com/aed">
-                      <div data-sanitized-class="justify-content-start">
-                        <div data-sanitized-class="flag-img">
-                          <i data-sanitized-class="fi fi-ae fib"></i>
-                        </div>
-                        <div>درهم اماراتي</div>
-                      </div>
-                    </a>
-                  </td>
-                  <td>
-                    <div>
-                      <span data-sanitized-class="fixed-num">14.8</span>
-                      
-                      <i data-sanitized-class="bi bi-caret-up-fill"></i>
-                      
-                    </div>
-                  </td>
-                  <td data-sanitized-class="market-cell">
-                    <div>
-                      <span data-sanitized-class="fixed-num">15.19</span>
-                      
-                      <i data-sanitized-class="bi bi-caret-up-fill"></i>
-                      
-                    </div>
-                    <div data-sanitized-class="range">15.08 - 15.27</div>
-                  </td>
-                </tr>
-                
-  
-              </tbody>
-            </table>]]></description>
-			<pubDate>Sat, 28 Nov 2026 22:02:15 +0200</pubDate>
-			<guid isPermaLink="false">1795896145434347</guid>
-		</item>
-		<item>
-			<title>أسعار العملات في مصر</title>
-			<link>https://realegp.com/</link>
-						<description><![CDATA[<table data-sanitized-class="table currencies-table">
-              <thead>
-                <tr data-sanitized-class="thick-border">
-                  <th data-sanitized-class="text-end">العملة</th>
-                  <th>سعر البنك</th>
-                  <th>
-                    <div>سعر السوق</div>
-                    <div data-sanitized-class="range">من - إلى</div>
-                  </th>
-                </tr>
-              </thead>
-              <tbody>
-                
-                <tr>
-                  <td data-sanitized-class="text-end">
-                    <a href="https://realegp.com/usd">
-                      <div data-sanitized-class="justify-content-start">
-                        <div data-sanitized-class="flag-img">
-                          <i data-sanitized-class="fi fi-us fib"></i>
-                        </div>
-                        <div>دولار أمريكي</div>
-                      </div>
-                    </a>
-                  </td>
-                  <td>
-                    <div>
-                      <span data-sanitized-class="fixed-num">54.77</span>
-                      
-                      <i data-sanitized-class="bi bi-caret-up-fill"></i>
-                      
-                    </div>
-                  </td>
-                  <td data-sanitized-class="market-cell">
-                    <div>
-                      <span data-sanitized-class="fixed-num">56.17</span>
-                      
-                      <i data-sanitized-class="bi bi-caret-up-fill"></i>
-                      
-                    </div>
-                    <div data-sanitized-class="range">55.78 - 56.45</div>
-                  </td>
-                </tr>
-                
-                <tr>
-                  <td data-sanitized-class="text-end">
-                    <a href="https://realegp.com/eur">
-                      <div data-sanitized-class="justify-content-start">
-                        <div data-sanitized-class="flag-img">
-                          <i data-sanitized-class="fi fi-eu fib"></i>
-                        </div>
-                        <div>يورو</div>
-                      </div>
-                    </a>
-                  </td>
-                  <td>
-                    <div>
-                      <span data-sanitized-class="fixed-num">59.98</span>
-                      
-                      <i data-sanitized-class="bi bi-caret-up-fill"></i>
-                      
-                    </div>
-                  </td>
-                  <td data-sanitized-class="market-cell">
-                    <div>
-                      <span data-sanitized-class="fixed-num">61.51</span>
-                      
-                      <i data-sanitized-class="bi bi-caret-up-fill"></i>
-                      
-                    </div>
-                    <div data-sanitized-class="range">61.08 - 61.82</div>
-                  </td>
-                </tr>
-                
-                <tr>
-                  <td data-sanitized-class="text-end">
-                    <a href="https://realegp.com/sar">
-                      <div data-sanitized-class="justify-content-start">
-                        <div data-sanitized-class="flag-img">
-                          <i data-sanitized-class="fi fi-sa fib"></i>
-                        </div>
-                        <div>ريال سعودي</div>
-                      </div>
-                    </a>
-                  </td>
-                  <td>
-                    <div>
-                      <span data-sanitized-class="fixed-num">14.49</span>
-                      
-                      <i data-sanitized-class="bi bi-caret-up-fill"></i>
-                      
-                    </div>
-                  </td>
-                  <td data-sanitized-class="market-cell">
-                    <div>
-                      <span data-sanitized-class="fixed-num">14.86</span>
-                      
-                      <i data-sanitized-class="bi bi-caret-up-fill"></i>
-                      
-                    </div>
-                    <div data-sanitized-class="range">14.76 - 14.93</div>
-                  </td>
-                </tr>
-                
-                <tr>
-                  <td data-sanitized-class="text-end">
-                    <a href="https://realegp.com/kwd">
-                      <div data-sanitized-class="justify-content-start">
-                        <div data-sanitized-class="flag-img">
-                          <i data-sanitized-class="fi fi-kw fib"></i>
-                        </div>
-                        <div>دينار كويتي</div>
-                      </div>
-                    </a>
-                  </td>
-                  <td>
-                    <div>
-                      <span data-sanitized-class="fixed-num">177.8</span>
-                      
-                      <i data-sanitized-class="bi bi-caret-up-fill"></i>
-                      
-                    </div>
-                  </td>
-                  <td data-sanitized-class="market-cell">
-                    <div>
-                      <span data-sanitized-class="fixed-num">182.37</span>
-                      
-                      <i data-sanitized-class="bi bi-caret-up-fill"></i>
-                      
-                    </div>
-                    <div data-sanitized-class="range">181.0 - 183.2</div>
-                  </td>
-                </tr>
-                
-                <tr>
-                  <td data-sanitized-class="text-end">
-                    <a href="https://realegp.com/aed">
-                      <div data-sanitized-class="justify-content-start">
-                        <div data-sanitized-class="flag-img">
-                          <i data-sanitized-class="fi fi-ae fib"></i>
-                        </div>
-                        <div>درهم اماراتي</div>
-                      </div>
-                    </a>
-                  </td>
-                  <td>
-                    <div>
-                      <span data-sanitized-class="fixed-num">14.8</span>
-                      
-                      <i data-sanitized-class="bi bi-caret-up-fill"></i>
-                      
-                    </div>
-                  </td>
-                  <td data-sanitized-class="market-cell">
-                    <div>
-                      <span data-sanitized-class="fixed-num">15.18</span>
-                      
-                      <i data-sanitized-class="bi bi-caret-up-fill"></i>
-                      
-                    </div>
-                    <div data-sanitized-class="range">15.07 - 15.26</div>
-                  </td>
-                </tr>
-                
-  
-              </tbody>
-            </table>]]></description>
-			<pubDate>Sat, 28 Nov 2026 20:32:15 +0200</pubDate>
-			<guid isPermaLink="false">1795890744107136</guid>
 		</item>
 
 	</channel>
